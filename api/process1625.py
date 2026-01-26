@@ -16,6 +16,19 @@ from dotenv import load_dotenv
 
 app = FastAPI()
 
+@app.get("/")
+def run_pipeline():
+    try:
+        sftp_host, sftp_user, sftp_pass, neon_db_url = load_environment_variables()
+
+        return {"status": "success", "message": "Pipeline executed"}
+
+    except Exception as e:
+        return JSONResponse(
+            status_code=500,
+            content={"status": "error", "detail": str(e)}
+        )
+
 def load_environment_variables():
     """Load environment variables from .env file."""
 
