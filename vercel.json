@@ -1,11 +1,18 @@
 {
   "builds": [
-    { "src": "api/**/*.py", "use": "@vercel/python" }
-  ],
-  "crons": [
     {
-      "path": "/api/process1625.py",
-      "schedule": "*/10 * * * *"
+      "src": "api/process1625.py",
+      "use": "@vercel/python"
+    }
+  ],
+  "routes": [
+    {
+      "src": "/api/process1625",
+      "dest": "api/process1625.py"
+    },
+    {
+      "src": "/api/process1625/(.*)",
+      "dest": "api/process1625.py"
     }
   ]
 }
