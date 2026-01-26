@@ -4,7 +4,7 @@
   ],
   "crons": [
     {
-      "path": "/api/process",
+      "path": "/api/process1625.py",
       "schedule": "*/10 * * * *"
     }
   ]
