@@ -4,15 +4,5 @@
       "src": "api/process1625.py",
       "use": "@vercel/python"
     }
-  ],
-  "routes": [
-    {
-      "src": "/api/process1625",
-      "dest": "api/process1625.py"
-    },
-    {
-      "src": "/api/process1625/(.*)",
-      "dest": "api/process1625.py"
-    }
   ]
 }
