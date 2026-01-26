@@ -194,3 +194,6 @@ async def process_handler():
 
     except Exception as e:
         return JSONResponse(status_code=500, content={"error": str(e)})
+
+# Add this at the end of your file
+handler = app
