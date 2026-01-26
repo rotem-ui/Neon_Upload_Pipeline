@@ -318,7 +318,7 @@ def move_sftp_file(ftp_host, ftp_user, ftp_pass, remote_file_path, done_folder):
             ftp.quit()
 
 
-@app.get("/api/process")
+@app.get("/")
 async def process_handler():
     """Serverless endpoint - processes one CSV file per call"""
     try:
