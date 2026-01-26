@@ -1,7 +1,7 @@
 {
   "buildCommand": "pip install -r requirements.txt",
   "functions": {
-    "api/process.py": {
+    "api/*.py": {
       "runtime": "python3.11"
     }
   },
